@@ -20,7 +20,7 @@
 + magias      Python · CI/CD com segurança · Docker · automação (TR-069, logs, blacklist)
 + estudando   Huawei · Fortinet · EVE-NG (MikroTik / OSPF)
 + próxima     Forense Digital  ← a quest principal
-+ covil       homelab de segurança e forense (em construção)
++ covil       HOMELAB (automa8) focado em segurança e automação (em construção)
 + guilda      Defesa Cibernética @ Impacta · conclusão dez/2026
 
 - fraqueza    reunião que podia ser um e-mail
