@@ -12,11 +12,21 @@
 
 ### 📜 `$ cat grimorio.md`
 
-- 💀 Saí do NOC para a cibersegurança e trouxe a vivência de operar rede de provedor
-- 🧪 Conjuro automações em **Python**: provisionamento TR-069, análise de logs, IPs em blacklist
-- 🔮 Estudando agora: **Huawei · Fortinet · EVE-NG (MikroTik/OSPF) · forense digital**
-- 🏰 Montando um **homelab** de segurança e forense
-- 🕯️ Pode falar comigo sobre redes, automação, SOC e forense
+```diff
+@@ grimorio.md — iago gil @@
+
++ origem      NOC de provedor de internet  →  Cibersegurança
++ classe      DevSecOps · Blue Team · SOC
++ magias      Python · CI/CD com segurança · Docker · automação (TR-069, logs, blacklist)
++ estudando   Huawei · Fortinet · EVE-NG (MikroTik / OSPF)
++ próxima     Forense Digital  ← a quest principal
++ covil       homelab de segurança e forense (em construção)
++ guilda      Defesa Cibernética @ Impacta · conclusão dez/2026
+
+- fraqueza    reunião que podia ser um e-mail
+
+  >> fale comigo sobre DevSecOps, redes, automação e segurança
+```
 
 <img src="./divider.svg" width="100%"/>
 
