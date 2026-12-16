@@ -15,7 +15,7 @@
 ```diff
 @@ grimorio.md — iago gil @@
 
-+ origem      NOC de provedor de internet  →  Cibersegurança
++ origem      NOC  →  Cibersegurança
 + classe      DevSecOps · Blue Team · SOC
 + magias      Python · CI/CD com segurança · Docker · automação (TR-069, logs, blacklist)
 + estudando   Huawei · Fortinet · EVE-NG (MikroTik / OSPF)
